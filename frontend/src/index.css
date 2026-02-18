@@ -1,0 +1,31 @@
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: #f8f9fa;
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+    monospace;
+}
+
+.card-dashboard {
+  transition: transform 0.2s;
+}
+
+.card-dashboard:hover {
+  transform: translateY(-5px);
+}
+
+.status-badge {
+  font-size: 0.85rem;
+  padding: 0.35em 0.65em;
+}
+
+.table-actions {
+  white-space: nowrap;
+}
